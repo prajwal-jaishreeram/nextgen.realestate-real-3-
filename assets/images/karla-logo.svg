@@ -1,0 +1,23 @@
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- House/Roofline shape incorporating K and A -->
+  <g fill="#666666">
+    <!-- K shape - vertical line -->
+    <rect x="8" y="20" width="4" height="40" />
+    <!-- K shape - diagonal line -->
+    <path d="M12 20 L25 35 L12 50 Z" stroke="#666666" stroke-width="2" fill="none" />
+    
+    <!-- A shape - inverted V -->
+    <path d="M25 20 L38 20 L32 35 L31 35 Z" stroke="#666666" stroke-width="2" fill="none" />
+    <!-- A shape - crossbar -->
+    <rect x="28" y="32" width="6" height="2" />
+    
+    <!-- House roof/wall connection -->
+    <rect x="38" y="20" width="4" height="30" />
+  </g>
+  
+  <!-- Text: KARLA ARJONA -->
+  <text x="55" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#666666">KARLA ARJONA</text>
+  
+  <!-- Text: REAL ESTATE SERVICES -->
+  <text x="55" y="52" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#666666">REAL ESTATE SERVICES</text>
+</svg>
