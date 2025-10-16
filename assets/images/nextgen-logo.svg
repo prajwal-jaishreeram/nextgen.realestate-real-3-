@@ -1,0 +1,18 @@
+<svg width="300" height="80" viewBox="0 0 300 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- NextGen Real Estate Logo with Custom Code -->
+  <g>
+    <!-- Background rectangle -->
+    <rect x="5" y="10" width="290" height="60" fill="#f8f9fa" stroke="#2C3E50" stroke-width="2" rx="8"/>
+    
+    <!-- Custom logo code -->
+    <text x="20" y="45" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#2C3E50">ezfyzkzkncxgl3zkcbd8</text>
+    
+    <!-- Real Estate subtitle -->
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#666666">REAL ESTATE</text>
+    
+    <!-- Decorative elements -->
+    <circle cx="270" cy="25" r="3" fill="#8E44AD"/>
+    <circle cx="270" cy="35" r="2" fill="#3498DB"/>
+    <circle cx="270" cy="45" r="2.5" fill="#E74C3C"/>
+  </g>
+</svg>
